@@ -1,0 +1,31 @@
+
+EXPERIMENT 08: RRDB-BASED IMAGE SUPER-RESOLUTION
+
+Dataset:
+- DIV2K training images: 800
+- DIV2K validation images: 100
+- Low-resolution input: 64 x 64
+- High-resolution target: 256 x 256
+- Scaling factor: 4x
+
+Model:
+- Compact RRDB-based generator
+- PyTorch implementation
+- Training device: NVIDIA RTX 3050 6GB
+- Training objective: L1 reconstruction loss
+
+Validation results:
+- Bicubic PSNR: 25.2856 dB
+- Model PSNR: 24.8161 dB
+- Bicubic SSIM: 0.7085167
+- Model SSIM: 0.70723796
+
+Conclusion:
+The current RRDB-based model did not outperform bicubic
+interpolation on the complete validation set.
+
+This implementation is ESRGAN-inspired but is not a full
+ESRGAN implementation because perceptual loss and
+adversarial discriminator training were not implemented.
+
+Further improvements are required.

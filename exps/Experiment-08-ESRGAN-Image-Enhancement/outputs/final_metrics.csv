@@ -1,0 +1,3 @@
+Method,PSNR (dB),SSIM
+Bicubic Interpolation,25.2856,0.7085167
+RRDB-based Model,24.8161,0.70723796

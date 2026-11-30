@@ -1,0 +1,10 @@
+path: C:/Users/VISHWA/Downloads/HCL/exps/Experiment-06-YOLOv5-Object-Detection/datasets/CPDD-YOLOv5-Detection
+train: train/images
+val: valid/images
+test: test/images
+nc: 4
+names:
+- Bolt
+- Nut
+- Screw
+- Washer

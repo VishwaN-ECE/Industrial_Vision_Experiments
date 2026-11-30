@@ -1,0 +1,20 @@
+
+EXPERIMENT 07 - U-NET CRACK SEGMENTATION
+
+Model: U-Net
+Dataset: DeepCrack
+Image size: 256 x 256
+Epochs: 30
+Optimizer: Adam
+Learning rate: 0.001
+Loss: Dice + BCE
+
+TEST PERFORMANCE:
+Dice Coefficient: 82.08%
+IoU: 69.61%
+Precision: 89.75%
+Recall: 75.62%
+Pixel Accuracy: 98.57%
+
+SAMPLE PREDICTION:
+Crack Pixel Percentage: 2.19%

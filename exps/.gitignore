@@ -1,0 +1,22 @@
+
+# Local DeepCrack dataset
+Experiment-07-U-Net-Crack-Segmentation/datasets/DeepCrack/
+
+# Dataset folders (keep locally, exclude from GitHub)
+Experiment-05-MobileNetV2-Steel-Defect-Classification/datasets/
+Experiment-06-YOLOv5-Object-Detection/datasets/
+Experiment-07-U-Net-Crack-Segmentation/datasets/
+Experiment-08-ESRGAN-Image-Enhancement/datasets/
+
+
+# Keep datasets locally; do not upload to GitHub
+Experiment-05-Defect-Classification/datasets/
+Experiment-06-YOLOv5-Object-Detection/datasets/
+Experiment-07-U-Net-Crack-Segmentation/datasets/
+Experiment-08-ESRGAN-Image-Enhancement/datasets/
+
+
+# DIV2K datasets - keep locally
+DIV2K_train_HR/
+DIV2K_valid_HR/
+

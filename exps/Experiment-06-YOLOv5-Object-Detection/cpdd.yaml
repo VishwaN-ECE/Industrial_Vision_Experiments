@@ -1,0 +1,11 @@
+﻿path: datasets/CPDD-Yolov8-2.v3i.yolov5pytorch
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names:
+  0: Bolt
+  1: Nut
+  2: Screw
+  3: Washer
