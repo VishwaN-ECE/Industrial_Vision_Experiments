@@ -1,0 +1,6 @@
+Original Text,Tokens,After Stop-word Removal,After Stemming,After Lemmatization
+The students are studying and playing games.,The students are studying and playing games .,students studying playing games,student studi play game,student study play game
+They studied very hard for their examinations.,They studied very hard for their examinations .,studied hard examinations,studi hard examin,study hard examination
+Natural language processing helps computers understand text.,Natural language processing helps computers understand text .,natural language processing helps computers understand text,natur languag process help comput understand text,natural language processing help computer understand text
+The researchers were analyzing different documents.,The researchers were analyzing different documents .,researchers analyzing different documents,research analyz differ document,researcher analyze different document
+Machine learning models are learning from textual data.,Machine learning models are learning from textual data .,machine learning models learning textual data,machin learn model learn textual data,machine learn model learn textual data

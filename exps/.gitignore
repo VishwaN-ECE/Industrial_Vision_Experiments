@@ -20,3 +20,9 @@ Experiment-08-ESRGAN-Image-Enhancement/datasets/
 DIV2K_train_HR/
 DIV2K_valid_HR/
 
+**/.venv/
+**/venv/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
